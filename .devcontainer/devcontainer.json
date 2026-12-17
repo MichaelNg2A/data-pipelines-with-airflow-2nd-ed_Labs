@@ -1,0 +1,16 @@
+{
+  "image": "mcr.microsoft.com/devcontainers/universal:6-noble",
+  "customizations": {
+    "codespaces": {
+      "repositories": {
+        "MichaelNg2A/Operator_Context": {
+          "permissions": { "contents": "write" }
+        }
+      }
+    },
+    "vscode": {
+      "extensions": ["openai.chatgpt"]
+    }
+  },
+  "postStartCommand": ["sh", ".devcontainer/scripts/ensure-operator-context.sh"]
+}
